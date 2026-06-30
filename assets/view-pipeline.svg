@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 320" width="860" height="320" role="img" aria-label="A folder of _*.js files, assembled into viewData, rendered by WBGC through WBC into a view">
+  <defs>
+    <linearGradient id="jg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9A825"/>
+      <stop offset="100%" style="stop-color:#FFCA28"/>
+    </linearGradient>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto">
+      <path d="M0,0 L7,3 L0,6 Z" fill="#90A4AE"/>
+    </marker>
+  </defs>
+
+  <!-- LEFT: the _*.js view folder -->
+  <rect x="18" y="92" width="190" height="136" rx="10" fill="#E65100"/>
+  <text x="113" y="114" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" font-weight="700" fill="#fff">view folder</text>
+  <rect x="34" y="124" width="158" height="20" rx="4" fill="#ffffff" opacity="0.95"/>
+  <text x="44" y="138" font-family="Menlo, Consolas, monospace" font-size="11" fill="#E65100">_init0.js · _init.js</text>
+  <rect x="34" y="150" width="158" height="20" rx="4" fill="#ffffff" opacity="0.95"/>
+  <text x="44" y="164" font-family="Menlo, Consolas, monospace" font-size="11" fill="#E65100">_viewComps.js</text>
+  <rect x="34" y="176" width="158" height="20" rx="4" fill="#ffffff" opacity="0.95"/>
+  <text x="44" y="190" font-family="Menlo, Consolas, monospace" font-size="11" fill="#E65100">data/_form.js …</text>
+  <text x="113" y="218" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="10" fill="#FFE0B2">import.meta.glob('_*.js')</text>
+
+  <!-- assembleViewData -->
+  <line x1="208" y1="160" x2="252" y2="160" stroke="#90A4AE" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="252" y="130" width="150" height="60" rx="10" fill="url(#jg)" stroke="#E65100" stroke-width="2"/>
+  <text x="327" y="156" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#4E2600">assembleViewData</text>
+  <text x="327" y="176" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="10" fill="#5D3A00">filename → viewData.&lt;key&gt;</text>
+
+  <!-- viewData -->
+  <line x1="402" y1="160" x2="446" y2="160" stroke="#90A4AE" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="446" y="132" width="120" height="56" rx="10" fill="#37474F"/>
+  <text x="506" y="158" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="14" font-weight="700" fill="#fff">viewData</text>
+  <text x="506" y="176" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="10" fill="#B0BEC5">{ init, viewComps, … }</text>
+
+  <!-- WBGC -->
+  <line x1="566" y1="160" x2="610" y2="160" stroke="#90A4AE" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="610" y="120" width="100" height="80" rx="10" fill="url(#jg)" stroke="#E65100" stroke-width="2"/>
+  <text x="660" y="150" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#4E2600">WBGC</text>
+  <text x="660" y="172" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="9.5" fill="#5D3A00">view container</text>
+  <text x="660" y="186" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="9.5" fill="#5D3A00">+ jsAccessibility</text>
+
+  <!-- WBC (core) -->
+  <line x1="710" y1="160" x2="754" y2="160" stroke="#90A4AE" stroke-width="2" marker-end="url(#arr)"/>
+  <rect x="754" y="120" width="92" height="80" rx="10" fill="#1976D2"/>
+  <text x="800" y="152" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#fff">WBC</text>
+  <text x="800" y="174" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="9.5" fill="#BBDEFB">@wbc-ui2/core</text>
+  <text x="800" y="188" text-anchor="middle" font-family="-apple-system, Segoe UI, sans-serif" font-size="9.5" fill="#BBDEFB">recursive render</text>
+
+  <!-- lifecycle ribbon under WBGC -->
+  <rect x="252" y="244" width="594" height="46" rx="8" fill="#FFF8E1" stroke="#FFCA28" stroke-width="1.5"/>
+  <text x="266" y="262" font-family="-apple-system, Segoe UI, sans-serif" font-size="10" font-weight="700" fill="#E65100">lifecycle</text>
+  <text x="266" y="280" font-family="Menlo, Consolas, monospace" font-size="11" fill="#5D3A00">_init0 (created) → _init (mounted) → _tracker (every render) → _finalAction (destroy)</text>
+
+  <!-- title -->
+  <text x="18" y="40" font-family="-apple-system, Segoe UI, sans-serif" font-size="18" font-weight="800" fill="#37474F">A folder is a view</text>
+  <text x="18" y="62" font-family="-apple-system, Segoe UI, sans-serif" font-size="12" fill="#78909C">@wbc-ui2/js — drop _*.js parts; the engine assembles and renders them through WBC.</text>
+</svg>

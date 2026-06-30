@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" width="400" height="140" role="img" aria-label="@wbc-ui2/js">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F9A825"/>
+      <stop offset="100%" style="stop-color:#FFCA28"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#E65100"/>
+      <stop offset="100%" style="stop-color:#F9A825"/>
+    </linearGradient>
+  </defs>
+
+  <!-- WBC hex icon with three "_*.js parts" assembling into one view -->
+  <polygon points="70,20 120,45 120,95 70,120 20,95 20,45" fill="url(#g)" stroke="#E65100" stroke-width="2"/>
+  <rect x="44" y="46" width="22" height="14" rx="3" fill="#ffffff" opacity="0.95"/>
+  <rect x="44" y="64" width="22" height="14" rx="3" fill="#ffffff" opacity="0.85"/>
+  <rect x="44" y="82" width="22" height="14" rx="3" fill="#ffffff" opacity="0.75"/>
+  <path d="M70,53 H82 M70,71 H82 M70,89 H82" stroke="#ffffff" stroke-width="2" fill="none" opacity="0.9"/>
+  <rect x="82" y="58" width="14" height="24" rx="4" fill="#ffffff" opacity="0.95"/>
+  <text x="89" y="75" text-anchor="middle" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#E65100">▤</text>
+
+  <!-- Wordmark -->
+  <text x="140" y="64" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="34" font-weight="700" fill="url(#g2)">wb-js</text>
+  <text x="141" y="92" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="15" font-weight="500" fill="#5f6b7a">A folder of _*.js &#8594; a rendered view</text>
+  <text x="141" y="112" font-family="-apple-system, Segoe UI, Roboto, sans-serif" font-size="12" font-weight="400" fill="#90A4AE">@wbc-ui2/js &#183; WBGC, driven by WBC</text>
+</svg>

@@ -1,0 +1,49 @@
+{
+  "name": "@wbc-ui2/js",
+  "version": "1.0.0-r01",
+  "description": "WBJS framework loader (WBGC) for Vue 2 — part of the @wbc-ui2 ecosystem. Standalone loader that drives @wbc-ui2/core (WBC) plus the dataviewer surface.",
+  "author": "Wissem Boughamoura <wissemb11@gmail.com> (https://www.wi-bg.com)",
+  "license": "MIT",
+  "homepage": "https://github.com/wbc-ui2/js#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wbc-ui2/js.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wbc-ui2/js/issues"
+  },
+  "bin": {
+    "wbjs-create-view": "./scripts/create-view.mjs"
+  },
+  "main": "dist/js2.umd.js",
+  "module": "dist/js2.es.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/js2.es.js",
+      "require": "./dist/js2.umd.js"
+    },
+    "./dist/*": "./dist/*"
+  },
+  "files": [
+    "dist",
+    "scripts",
+    "logo",
+    "assets",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "tag": "next"
+  },
+  "peerDependencies": {
+    "@wbc-ui2/core": "1.0.0-r01",
+    "vue": "^2.7.16"
+  },
+  "peerDependenciesMeta": {
+    "@wbc-ui2/dataviewer": {
+      "optional": true
+    }
+  }
+}
