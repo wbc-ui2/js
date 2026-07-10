@@ -1,6 +1,6 @@
 {
   "name": "@wbc-ui2/js",
-  "version": "1.0.0-r01",
+  "version": "1.0.0-r02",
   "description": "WBJS framework loader (WBGC) for Vue 2 — part of the @wbc-ui2 ecosystem. Standalone loader that drives @wbc-ui2/core (WBC) plus the dataviewer surface.",
   "author": "Wissem Boughamoura <wissemb11@gmail.com> (https://www.wi-bg.com)",
   "license": "MIT",
@@ -38,7 +38,7 @@
     "tag": "next"
   },
   "peerDependencies": {
-    "@wbc-ui2/core": "1.0.0-r01",
+    "@wbc-ui2/core": "1.0.0-r02",
     "vue": "^2.7.16"
   },
   "peerDependenciesMeta": {
